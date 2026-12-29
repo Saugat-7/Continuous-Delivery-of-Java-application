@@ -12,7 +12,7 @@ The main objective of this project is to automate the software delivery process,
 
 ## Architecture Diagram
 
-![CI/CD Pipeline Architecture](<img width="982" height="457" alt="Screenshot 2026-12-29 091109" src="https://github.com/user-attachments/assets/50cade34-d535-492a-bd63-4c2bf2d62fcf" />
+![CI/CD Pipeline Architecture](<Project architeture" />
 )
 
 ## Technologies Used
